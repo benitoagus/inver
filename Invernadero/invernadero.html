@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invernadero Firebase</title>
+  <link rel="stylesheet" href="invernadero.css">
+  <!-- SDK Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+</head>
+<body>
+
+<img src="IMG_20251024_175820.jpg" alt="">
+
+<h1>Invernadero</h1>
+
+<!-- 🔹 Login -->
+<div id="login">
+  <h2>Inicio de Sesión</h2>
+  <input id="email" type="email" placeholder="Correo electrónico"><br><br>
+  <input id="password" type="password" placeholder="Contraseña"><br><br>
+  <button id="btnLogin">Acceder</button>
+</div>
+
+<!-- 🔹 Página Secundaria -->
+<div id="secundaria">
+  <h2 id="bienvenida"></h2>
+
+  <h3>Registrar Planta</h3>
+  <input id="nombrePlanta" placeholder="Nombre científico"><br><br>
+  <input id="codigoPlanta" placeholder="Código de planta"><br><br>
+  <button id="btnRegistrar">Registrar Planta</button>
+  <button id="btnCerrar">Cerrar sesión</button>
+
+  <h3>Buscar Planta</h3>
+  <input id="buscarPlanta" placeholder="Nombre o código"><br><br>
+  <button id="btnBuscar">Buscar</button>
+
+  <table id="tablaPlantas">
+    <thead>
+      <tr>
+        <th>Nombre Científico</th>
+        <th>Código</th>
+        <th>Registrado por</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
+
+<script src="invernadero.js"></script>
+</body>
+</html>
